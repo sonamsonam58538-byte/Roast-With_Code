@@ -4,47 +4,285 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RoastWithCode</title>
+
+    <title>RoastWithCode | Code Your Thoughts</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>🔥 RoastWithCode</h1>
-        <p>Code Your Thoughts. Roast Your Situations.</p>
-    </header>
+    <!-- Navigation -->
+    <nav class="navbar">
 
-    <main>
-        <h2>Welcome to RoastWithCode!</h2>
+        <div class="logo">
+            🔥 Roast<span>WithCode</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Explore</a>
+            <a href="#generator">Roast Generator</a>
+            <a href="#community">Community</a>
+        </div>
+
+        <a class="github-btn"
+           href="https://github.com/sonamsonam58538-byte/Roast-With_Code"
+           target="_blank">
+            GitHub ↗
+        </a>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">WELCOME TO THE WORLD OF CODE & HUMOUR</p>
+
+            <h1>
+                Code Your Thoughts.<br>
+                <span>Roast Your World.</span>
+            </h1>
+
+            <p class="hero-description">
+                A creative open-source community where developers
+                turn everyday situations into hilarious code.
+                Write, share and enjoy programming humour!
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#categories" class="primary-btn">
+                    Explore Roasts →
+                </a>
+
+                <a href="https://github.com/sonamsonam58538-byte/Roast-With_Code"
+                   target="_blank"
+                   class="secondary-btn">
+                    Contribute on GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="code-card">
+
+                <div class="code-header">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <p>roast.js</p>
+                </div>
+
+                <div class="code-content">
+                    <p><span class="purple">const</span> life = {</p>
+                    <p class="indent">problems: <span class="orange">"404"</span>,</p>
+                    <p class="indent">motivation: <span class="orange">null</span>,</p>
+                    <p class="indent">sleep: <span class="green">"infinite"</span></p>
+                    <p>};</p>
+                    <br>
+                    <p><span class="purple">while</span> (life) {</p>
+                    <p class="indent">tryAgain();</p>
+                    <p>}</p>
+                </div>
+
+                <div class="code-footer">
+                    <span>●</span> Running on caffeine...
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+<section class="categories section" id="categories">
+
+    <div class="section-heading">
+        <p class="tagline">FIND YOUR FAVOURITE ROAST</p>
+        <h2>Explore <span>Categories</span></h2>
+        <p>Every situation deserves a little programming humour.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <button class="category-card" onclick="showCategory('student')">
+            <div class="category-icon">🎓</div>
+            <h3>Student Life</h3>
+            <p>Assignments, exams and endless deadlines.</p>
+        </button>
+
+        <button class="category-card" onclick="showCategory('programmer')">
+            <div class="category-icon">💻</div>
+            <h3>Programmer Life</h3>
+            <p>Debugging, errors and coding struggles.</p>
+        </button>
+
+        <button class="category-card" onclick="showCategory('friendship')">
+            <div class="category-icon">😂</div>
+            <h3>Friendship</h3>
+            <p>Friends, fun and unforgettable moments.</p>
+        </button>
+
+        <button class="category-card" onclick="showCategory('relationship')">
+            <div class="category-icon">❤️</div>
+            <h3>Relationships</h3>
+            <p>Funny takes on everyday relationships.</p>
+        </button>
+
+        <button class="category-card" onclick="showCategory('daily')">
+            <div class="category-icon">🌍</div>
+            <h3>Daily Life</h3>
+            <p>Because daily life is full of bugs.</p>
+        </button>
+
+        <button class="category-card" onclick="showCategory('overthinking')">
+            <div class="category-icon">🤯</div>
+            <h3>Overthinking</h3>
+            <p>Infinite thoughts, zero solutions.</p>
+        </button>
+
+    </div>
+
+    <div class="category-results" id="categoryResults" aria-live="polite">
+        <h2 id="categoryTitle"></h2>
+        <div id="categoryRoasts"></div>
+    </div>
+
+</section>
+
+    <!-- Roast Generator -->
+    <section class="generator-section section" id="generator">
+
+        <div class="generator-box">
+
+            <p class="tagline">READY FOR SOME HUMOUR?</p>
+
+            <h2>Get Your Random <span>Roast!</span></h2>
+
+            <p>Click the button and see what the code says about you.</p>
+
+            <div class="roast-output" id="roastOutput">
+                Your roast will appear here! 😂
+            </div>
+
+            <button onclick="generateRoast()" class="primary-btn">
+                🔥 Roast Me!
+            </button>
+
+        </div>
+
+    </section>
+<!-- Community Code Gallery -->
+<section class="code-gallery section" id="codeGallery">
+
+    <div class="section-heading">
+        <p class="tagline">REAL CODES FROM REAL CONTRIBUTORS</p>
+
+        <h2>Community <span>Code Gallery</span></h2>
 
         <p>
-            A creative open-source community
-            where coding meets humour.
+            Explore funny code contributions submitted
+            by developers around the world.
         </p>
+    </div>
 
-        <h2>Explore Roasts</h2>
+    <div id="githubRoasts" class="github-roasts">
 
-        <ul>
-            <li>Student Life</li>
-            <li>Friendship</li>
-            <li>Relationship</li>
-            <li>Daily Life</li>
-            <li>Programmer Life</li>
-        </ul>
+        <p>Click below to explore community codes!</p>
 
-        <h2>Want to Contribute?</h2>
+    </div>
 
-        <p>
-            Everyone is welcome!
-            Share your creativity and contribute to our project.
-        </p>
+    <button class="primary-btn" onclick="loadCommunityRoasts()">
+        🚀 Explore Community Codes
+    </button>
 
-    </main>
+</section>
 
+  <!-- Community Section -->
+<section class="community section" id="community">
+
+    <p class="tagline">BUILT BY DEVELOPERS, FOR DEVELOPERS</p>
+
+    <h2>Join Our <span>Open Source Community</span></h2>
+
+    <p>
+        Have a funny idea? Turn it into code!
+        Share your creativity and become a contributor
+        to RoastWithCode.
+    </p>
+
+    <div class="community-grid">
+
+        <div class="community-card">
+            <h3>🍴 Fork the Repository</h3>
+            <p>
+                Create your own copy of RoastWithCode
+                on GitHub.
+            </p>
+        </div>
+
+        <div class="community-card">
+            <h3>💻 Add Your Roasts</h3>
+            <p>
+                Write funny code roasts in your
+                favourite programming language.
+            </p>
+        </div>
+
+        <div class="community-card">
+            <h3>🚀 Submit a Pull Request</h3>
+            <p>
+                Share your contribution and let
+                the community review your work.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="community-buttons">
+
+        <a href="https://github.com/sonamsonam58538-byte/Roast-With_Code"
+           target="_blank"
+           class="primary-btn">
+            Visit GitHub Repository ↗
+        </a>
+
+        <a href="https://github.com/sonamsonam58538-byte/Roast-With_Code/blob/main/CONTRIBUTING.md"
+           target="_blank"
+           class="secondary-btn">
+            Read Contribution Guide
+        </a>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
     <footer>
-        <p>Built with ❤️ by the Open Source Community</p>
+
+        <h3>🔥 RoastWithCode</h3>
+
+        <p>Code Your Thoughts. Roast Your Situations.</p>
+
+        <p>Built with ❤️ by the Open Source Community.</p>
+
+        <p class="copyright">
+            © 2026 RoastWithCode. Open Source Project.
+        </p>
+
     </footer>
 
-</body>
 
+    <script src="script.js"></script>
+
+</body>
 </html>
