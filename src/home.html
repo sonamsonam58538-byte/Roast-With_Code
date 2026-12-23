@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoastWithCode | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span>🔥</span> RoastWithCode
+        </div>
+
+        <div class="nav-links">
+            <a href="home.html" class="active">Home</a>
+            <a href="index.html#community">Community</a>
+            <a href="index.html#categories">Categories</a>
+            <a href="index.html#generator">Roast Generator</a>
+        </div>
+
+        <div class="nav-auth">
+            <div id="githubUserProfile"></div>
+
+            <button id="githubLoginBtn" class="login-btn">
+                Login with GitHub
+            </button>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN HOME PAGE -->
+    <main class="home-container">
+
+        <!-- HEADING -->
+        <section class="home-heading">
+
+            <div>
+                <span class="home-tag">WELCOME TO THE COMMUNITY</span>
+
+                <h1>Latest Codes 🔥</h1>
+
+                <p>
+                    Discover what developers are coding and sharing.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- FEED SECTION -->
+        <section class="home-feed-section">
+
+            <!-- FEED HEADER -->
+            <div class="feed-heading">
+
+                <div>
+                    <h2>Community Feed</h2>
+                    <p>Fresh code posts from the community.</p>
+                </div>
+
+            </div>
+
+
+            <!-- FEED FILTERS -->
+            <div class="feed-tabs">
+
+                <button class="feed-tab active" data-sort="latest">
+                    Latest
+                </button>
+
+                <button class="feed-tab" data-sort="trending">
+                    Trending
+                </button>
+
+                <button class="feed-tab" data-sort="liked">
+                    Most Liked
+                </button>
+
+            </div>
+
+
+            <!-- ALL POSTS WILL LOAD HERE -->
+            <div class="home-feed-wrapper">
+
+                <div id="githubRoasts">
+
+                    <div class="feed-loading">
+                        <div class="loading-spinner"></div>
+                        <p>Loading latest codes...</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- COMMENT DRAWER -->
+    <div
+        id="commentDrawer"
+        class="comment-drawer"
+        aria-hidden="true">
+
+        <div class="drawer-header">
+
+            <div>
+                <h3>Comments</h3>
+                <p>Join the conversation.</p>
+            </div>
+
+            <button
+                id="closeCommentDrawer"
+                class="close-drawer"
+                aria-label="Close comments">
+
+                &times;
+
+            </button>
+
+        </div>
+
+
+        <!-- COMMENTS -->
+        <div
+            id="drawerComments"
+            class="drawer-comments">
+
+        </div>
+
+
+        <!-- COMMENT INPUT -->
+        <div class="drawer-input-area">
+
+            <input
+                type="text"
+                id="drawerCommentInput"
+                placeholder="Write a comment..."
+                maxlength="1000">
+
+            <button id="drawerCommentSubmit">
+                Post
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            🔥 RoastWithCode — Code Your Thoughts. Roast Your Bugs.
+        </p>
+
+        <span>Made with 💜 by the developer community.</span>
+
+    </footer>
+
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- EXISTING JAVASCRIPT -->
+    <script src="home.js"></script>
+
+</body>
+
+</html>
+
